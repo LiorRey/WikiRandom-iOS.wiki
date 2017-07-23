@@ -27,3 +27,5 @@ Here are some screenshots from WikiRandom:
 ***
 
 [[https://github.com/LiorRey/WikiRandom-iOS/blob/master/WikiRandom%20-%20iOS%20-%20Screenshot%203.png]]
+
+© 2017 Lior Reytan, Aviv Rahamim. All Rights Reserved.
